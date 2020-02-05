@@ -1,32 +1,32 @@
-{
-  entities: {
-    users: {
-      1: {
-        id: 1,
-        username: "kaiba",
-        first_name: "Kai",
-        last_name: "Ho",
-        email: "ggez@gmail.com",
-        watched_company_ids: [22, 99, 109],
-        portfolio_value: 2223.94, 
+     {
+       entities: {
+        users: {
+         1: {
+          id: 1,
+          username: "kaiba",
+          first_name: "Kai",
+          last_name: "Ho",
+          email: "ggez@gmail.com",
+          watched_company_ids: [22, 99, 109],
+          portfolio_value: 2223.94, 
       },
-      2: {
-        id: 2,
-        username: "burnedlight",
-        first_name: "steve",
-        last_name: "boi",
-        email: "burnedlight45@gmail.com",
-        watched_company_ids: [6, 99, 109, 800],
-        portfolio_value: 9999.13, 
+         2: {
+          id: 2,
+          username: "burnedlight",
+          first_name: "steve",
+          last_name: "boi",
+          email: "burnedlight45@gmail.com",
+          watched_company_ids: [6, 99, 109, 800],
+          portfolio_value: 9999.13, 
       },
-      3: {
-        id: 3,
-        username: "setakoon,
-        first_name: "tai",
-        last_name: "tia",
-        email: "furguy3@yahoo.com",
-        watched_company_ids: [1, 2, 3, 5],
-        portfolio_value: 13.37, 
+         3: {
+          id: 3,
+          username: "setakoon,
+          first_name: "tai",
+          last_name: "tia",
+          email: "furguy3@yahoo.com",
+          watched_company_ids: [1, 2, 3, 5],
+          portfolio_value: 13.37, 
       },
     },
     companies: {
@@ -66,19 +66,4 @@
         buy: true,
       },
     },
-
   },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: [
-      "Incorrect username/password combination"
-    ],
-    transactionForm: [
-      "Insufficient amount of money"
-    ],
-  },
-  session: { currentUserId: 10
-  }
-}
