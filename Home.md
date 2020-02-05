@@ -4,4 +4,6 @@ Welcome to the SobbingHood-FullStack wiki!`
 
 * [_**Schema**_](https://github.com/Kaichloe/RobinHood-FullStack/wiki/Schema)
 
+* [_**Sample State**_](https://github.com/Kaichloe/SobbingHood-/wiki/Sample-State)
+
 
