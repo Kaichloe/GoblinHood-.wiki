@@ -67,3 +67,18 @@
       },
     },
   },
+
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: [
+      "Incorrect username/password combination"
+    ],
+    transactionForm: [
+      "Insufficient amount of money"
+    ],
+  },
+  session: { currentUserId: 22
+  }
+}
