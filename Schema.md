@@ -5,7 +5,8 @@
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| name            | string    | not null, indexed, unique |
+| first_name      | string    | not null, indexed, unique |
+| last_name       | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | session_token   | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
@@ -14,7 +15,7 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-1. index on name, unique: true
+1. index on first and last name, unique: true
 2. index on email, unique: true
 3. index on session_token, unique: true
 4. users has many transactions
@@ -45,14 +46,13 @@
 | **Column Name**   | **Data Type** | **Details**           |
 |-------------------|-----------|---------------------------|
 | id                | integer   | not null, indexed, primary key|
-| watched_companies | array     | optional, foreign keys    |
 | user_id           | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
 
 1. index on id, unique: true
-2. option watched_companies (array of companies watched) 
-3. index on user_id, unqiue: true (points to the user whose watchlist is it)
+2. index on user_id, unqiue: true (points to the user whose watchlist is it)
+3. watchlist will be a joins tables of users and companies 
 
 ***
 
