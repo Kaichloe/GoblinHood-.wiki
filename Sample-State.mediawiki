@@ -30,11 +30,11 @@
       },
     },
     companies: {
-      "TWILO": {
+      22: {
         id: 22,
         ticker: "TWILO",
       },
-      "SEEL": {
+      23: {
         id: 23,
         ticker: "SEEL",
       },
