@@ -48,7 +48,7 @@
         date: "02-4-20",
         quantity: 0,
         purchasePrice: 131.15,
-        buy: false,
+        averagePerShare: 132.30
       },
       89: {
         id: 16,
@@ -57,8 +57,7 @@
         date: "06-8-19",
         quantity: 8,
         purchasePrice: 1000.35,
-        averagePerShare: 1000.65,
-        buy: true,
+        averagePerShare: 1000.65
       },
       64: {
         id: 9,
@@ -67,8 +66,7 @@
         date: "08-22-19",
         quantity: 8,
         purchasePrice: 19.24,
-        averagePerShare: 19.28,
-        buy: true,
+        averagePerShare: 19.28
       },
     },
    }
