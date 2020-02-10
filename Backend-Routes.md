@@ -5,7 +5,6 @@ API Endpoints
 ***
 Users
   * `POST create` /api/users - sign up
-  * `GET show` /api/users/:id - additional info on user
 
 Session
   * `POST-create` /api/session - log in
