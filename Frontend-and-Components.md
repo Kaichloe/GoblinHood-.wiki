@@ -19,6 +19,8 @@
  * Articles (with images/logo/thumbnail with link)
 
 **ROUTES**
+ `/`
+   * Splash
 
  `/login`
    * SessionForm
@@ -26,8 +28,12 @@
  `/signup`
    * SessionForm
 
- `/demoUser`
-   * SessionForm
+ `/profile`
+   * watchlist
+   * transactions
+   * searchBar
 
  `/stocks`
-    * /stocks/:stockId
+   * /stocks/:stockId (profile page of stocks)
+   * graphs (performance 1d-All)
+   * transaction(position)
