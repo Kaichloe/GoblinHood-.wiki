@@ -19,4 +19,4 @@ Transactions
 WatchLists
   * `GET-index` /api/watchlists
   * `POST-create` /api/watchlist_stocks/ - user starts watching a stock
-  * `DELETE-destroy` _/api/watched_stocks/:stock_watch_id -user stops watching a stock
+  * `DELETE-destroy` /api/watched_stocks/:stock_watch_id - user stops watching a stock
