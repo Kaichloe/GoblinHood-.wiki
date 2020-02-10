@@ -19,6 +19,7 @@
  * Articles (with images/logo/thumbnail with link)
 
 **ROUTES**
+
  `/`
    * Splash
 
