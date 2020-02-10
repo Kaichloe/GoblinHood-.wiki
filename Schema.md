@@ -46,13 +46,15 @@
 | **Column Name**   | **Data Type** | **Details**           |
 |-------------------|-----------|---------------------------|
 | id                | integer   | not null, indexed, primary key|
-| user_id           | string    | not null, indexed, unique |
+| user_id           | integer    | not null, indexed, unique |
+| company_id      | integer    | not null, indexed, unique |
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
 
 1. index on id, unique: true
-2. index on user_id, unqiue: true (points to the user whose watchlist is it)
-3. watchlist will be a joins tables of users and companies 
+2. index on user_id, unique: true (points to the user whose watchlist is it)
+3. index on company_id, unique: true (points to the user whose watchlist is it)
+4. watchlist will be a joins tables of users and companies 
 
 ***
 
