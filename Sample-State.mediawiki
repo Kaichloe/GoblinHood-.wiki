@@ -3,29 +3,26 @@
         users: {
          1: {
           id: 1,
-          username: "kaiba",
           firstName: "Kai",
           lastName: "Ho",
           email: "ggez@gmail.com",
-          watchedCompanyIds: [22, 99, 109],
+          buyingPower: 200,
           portfolioValue: 2223.94, 
       },
          2: {
           id: 2,
-          username: "burnedlight",
           firstName: "steve",
           lastName: "boi",
           email: "burnedlight45@gmail.com",
-          watchedCompanyIds: [6, 99, 109, 800],
+          buyingPower: 0.5
           portfolioValue: 9999.13, 
       },
          3: {
           id: 3,
-          username: "setakoon,
           firstName: "tai",
           lastName: "tia",
           email: "furguy3@yahoo.com",
-          watchedCompanyIds: [1, 2, 3, 5],
+          buyingPower: 0
           portfolioValue: 13.37, 
       },
     },
