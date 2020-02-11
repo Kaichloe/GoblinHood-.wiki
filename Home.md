@@ -1,4 +1,4 @@
-# `Welcome to the GobinHood!`
+# `Welcome to the GoblinHood!`
 
    [_**MVP Checklist**_](https://github.com/Kaichloe/RobinHood-FullStack/wiki/MVP-Checklist)
 
