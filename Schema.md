@@ -65,7 +65,7 @@
 | company_id      | integer| not null, indexed, foreign key|
 | purchase_price  | float     | not null                  |
 | quantity        | integer   | not null                  |
-| averagePerShare | integer   | not null                  |
+| average_per_share | integer   | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
