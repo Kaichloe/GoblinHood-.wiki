@@ -6,16 +6,14 @@
           firstName: "Kai",
           lastName: "Ho",
           email: "ggez@gmail.com",
-          buyingPower: 200,
-          portfolioValue: 2223.94, 
+          buyingPower: 200, 
       },
          2: {
           id: 2,
           firstName: "steve",
           lastName: "boi",
           email: "burnedlight45@gmail.com",
-          buyingPower: 0.5
-          portfolioValue: 9999.13, 
+          buyingPower: 0.5 
       },
          3: {
           id: 3,
@@ -23,7 +21,6 @@
           lastName: "tia",
           email: "furguy3@yahoo.com",
           buyingPower: 0
-          portfolioValue: 13.37, 
       },
     },
     companies: {
